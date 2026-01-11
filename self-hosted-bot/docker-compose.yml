@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  brother-johnson:
+    build: .
+    container_name: brother-johnson-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - TZ=America/New_York  # Set your timezone
+    networks:
+      - bot-network
+    # Uncomment to see logs in real-time
+    # logging:
+    #   driver: "json-file"
+    #   options:
+    #     max-size: "10m"
+    #     max-file: "3"
+
+networks:
+  bot-network:
+    driver: bridge

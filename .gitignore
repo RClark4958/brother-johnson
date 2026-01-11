@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Wrangler
+.wrangler/
+.dev.vars
+
+# Environment files
+.env
+.env.local
+*.local
+
+# Build output
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Go binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test files
+*.test
+*.out
+go.work
+
+# Logs
+*.log
